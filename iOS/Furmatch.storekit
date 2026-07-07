@@ -1,0 +1,29 @@
+{
+  "identifier" : "furmatch",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "furmatch_pro_unlock",
+      "localizations" : [
+        {
+          "description" : "Full litter pedigree tracking with offspring outcome notes",
+          "displayName" : "Furmatch Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "furmatch_pro_unlock",
+      "referenceName" : "Furmatch Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
